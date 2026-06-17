@@ -1,0 +1,38 @@
+# Dipendenze
+node_modules/
+
+# Build output
+dist/
+.next/
+out/
+
+# Variabili d'ambiente (tutti i livelli)
+.env
+.env.local
+.env.*.local
+**/.env
+**/.env.local
+**/.env.*.local
+
+# File caricati dagli utenti (documenti immobili)
+uploads/
+**/uploads/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Log
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Editor
+.vscode/settings.json
+.idea/
+
+# Prisma
+packages/core/prisma/migrations/*.sql.bak
+
+# Turbo cache
+.turbo/
